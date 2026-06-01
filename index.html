@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer ></script>
+</head>
+<body>
+<form>
+<input type="text" id="studentFirstName" placeholder = "Student First Name" required minlength = "2"  maxlength = "10">   
+<input type="text" id="studentLastName" placeholder="Student Last Name" required minlength = "2" maxlength="10">
+<input type="number" id="grade"placeholder= "Grade"  required minlength="0" maxlength="100">
+
+<table id="student">
+<thead>
+<tr>
+<th>First name</th>
+<th>Last name</th>
+<th>Grade</th>
+
+</tr>
+
+</thead>
+
+<tbody id="studentTable">
+
+</tbody>
+
+</table>
+
+
+<p id = "sum">The sum is:  </p>
+
+<button type ="button" id="studentInfoBtn" onclick="addStudent()">Add the info above</button>
+
+</form>
+
+
+
+
+</body>
+</html>
