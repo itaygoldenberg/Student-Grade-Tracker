@@ -1,57 +1,95 @@
-<div align="center">
+<p align="center">
+  <img src="./docs/readme-banner.svg" alt="Student Grade Tracker animated project banner" width="100%" />
+</p>
 
-# Student Grade Tracker
+<p align="center">
+  <a href="https://itaygoldenberg.github.io/Student-Grade-Tracker/"><img src="./docs/actions/primary.svg" alt="Open the live Student Grade Tracker application" width="250" /></a>
+  <a href="https://github.com/itaygoldenberg/Student-Grade-Tracker"><img src="./docs/actions/source.svg" alt="View Student Grade Tracker source code" width="250" /></a>
+  <a href="https://www.linkedin.com/in/itay-goldenberg/"><img src="./docs/actions/linkedin.svg" alt="Connect with Itay Goldenberg on LinkedIn" width="250" /></a>
+</p>
 
-**A simple classroom dashboard for recording students and monitoring the class average.**
+<p align="center">
+  <a href="#overview">Overview</a>&nbsp;&middot;&nbsp;
+  <a href="#features">Features</a>&nbsp;&middot;&nbsp;
+  <a href="#workflow">Workflow</a>&nbsp;&middot;&nbsp;
+  <a href="#technology">Technology</a>&nbsp;&middot;&nbsp;
+  <a href="#running-locally">Local setup</a>
+</p>
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_Tracker-2563eb?style=for-the-badge&logo=githubpages&logoColor=white)](https://itaygoldenberg.github.io/Student-Grade-Tracker/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111)](https://developer.mozilla.org/docs/Web/JavaScript)
-
-</div>
+> [!NOTE]
+> A browser-based classroom dashboard focused on validation, derived statistics and persistent state.
 
 ## Overview
 
-Student Grade Tracker is a lightweight frontend application for maintaining a classroom grade list. It validates each record, renders the class roster dynamically and recalculates the average whenever the saved data changes.
+Student Grade Tracker is a lightweight classroom dashboard for recording student names and grades in a clear roster.
+
+The application validates every record, renders the table dynamically and recalculates the class average whenever the dataset changes.
+
+<table><tr><td align="center" width="25%"><strong>0-100</strong><br /><sub>grade range</sub></td><td align="center" width="25%"><strong>VALID</strong><br /><sub>student input</sub></td><td align="center" width="25%"><strong>AVG</strong><br /><sub>class result</sub></td><td align="center" width="25%"><strong>LOCAL</strong><br /><sub>saved roster</sub></td></tr></table>
+
+| Project detail | Implementation |
+|---|---|
+| Record | First name, last name and grade |
+| Validation | Name checks and 0-100 grade range |
+| Summary | Live student count and class average |
+| Persistence | localStorage-backed roster |
+
+## Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Workflow](#workflow)
+- [Technology](#technology)
+- [Project structure](#project-structure)
+- [Running locally](#running-locally)
+- [Operational notes](#operational-notes)
+- [Author](#author)
 
 ## Features
 
-- Add a student's first name, last name and grade.
-- Validate names and grades before adding a record.
-- Restrict grades to the supported `0-100` range.
-- Display every student in a clear table.
-- Recalculate and present the current class average.
-- Remove individual student records.
-- Persist the roster with browser `localStorage`.
-- Run entirely in the browser with no backend.
+### Validated records
 
-## Data Flow
+Student names and grades are checked before a record enters the roster. Grades are constrained to the supported 0-100 range.
 
-```text
-Student form -> validation -> saved roster -> localStorage -> table and average
-```
+### Live classroom summary
 
-## Tech Stack
+The class average is derived from the current roster and updates automatically when records are added or removed.
+
+### Persistent roster
+
+Saved students are restored from localStorage when the browser returns to the application.
+
+## Workflow
+
+<p align="center">
+  <img src="./docs/workflow.svg" alt="Student Grade Tracker animated application workflow" width="100%" />
+</p>
+
+## Technology
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="Student Grade Tracker primary technology logos" />
+</p>
 
 | Technology | Role |
 |---|---|
 | HTML5 | Student form and roster table |
-| CSS3 | Responsive classroom dashboard styling |
-| JavaScript | Validation, average calculation and rendering |
+| CSS3 | Responsive classroom dashboard |
+| JavaScript | Validation, averages and rendering |
 | Web Storage API | Persistent student records |
 
-## Project Structure
+## Project structure
 
 ```text
 Student-Grade-Tracker/
 |-- index.html     Tracker interface
-|-- style.css      Layout and visual styling
+|-- style.css      Classroom dashboard styling
 |-- main.js        Student and grade logic
+|-- docs/          README-only visual assets
 `-- README.md      Project documentation
 ```
 
-## Run Locally
+## Running locally
 
 ```bash
 git clone https://github.com/itaygoldenberg/Student-Grade-Tracker.git
@@ -60,8 +98,19 @@ cd Student-Grade-Tracker
 
 Open `index.html` in a browser. No installation or API configuration is required.
 
+## Operational notes
+
+- The tracker stores records only in the current browser.
+- Clearing site storage removes the saved roster.
+
 ## Author
 
-Built by **Itay Goldenberg**.
+<p align="center">
+  <strong>Itay Goldenberg</strong><br />
+  Full Stack Developer Student
+</p>
 
-[GitHub](https://github.com/itaygoldenberg) | [LinkedIn](https://www.linkedin.com/in/itay-goldenberg/)
+<p align="center">
+  <a href="https://github.com/itaygoldenberg"><img src="./docs/actions/github.svg" alt="Itay Goldenberg on GitHub" width="250" /></a>
+  <a href="https://www.linkedin.com/in/itay-goldenberg/"><img src="./docs/actions/linkedin.svg" alt="Itay Goldenberg on LinkedIn" width="250" /></a>
+</p>
